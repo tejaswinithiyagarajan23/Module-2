@@ -19,3 +19,4 @@ print("Binary representation of", a, "is:", binary_value)
 <img width="722" height="107" alt="image" src="https://github.com/user-attachments/assets/894732ed-c91d-47c4-8469-f66da1cb05c9" />
 
 ## Result
+The decimal number 16 has been successfully converted to its binary representation (0b10000, where 0b is Python's prefix indicating a binary number) using the built-in bin() function.
