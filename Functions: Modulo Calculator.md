@@ -12,8 +12,18 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+def result(a, b):
+    mod = a % b
+    print("Modulo:", mod)
+
+num1 = int(input("Enter the first integer: "))
+num2 = int(input("Enter the second integer: "))
+
+result(num1, num2)
+
 
 ## Output
+<img width="595" height="182" alt="image" src="https://github.com/user-attachments/assets/fb797f13-8d13-4729-a42a-b48819d0bbac" />
 
 ## Result
+The Python program successfully defines the result function, accepts two integer inputs from the user, computes their remainder using the % operator, and displays the output.
